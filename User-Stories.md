@@ -38,4 +38,4 @@ As a registered user, after visiting the main page, i first should login into th
 ## Story Boards
 
 * [First Iteration](https://docs.google.com/presentation/d/1cZR19oimoVkCnGwyt4ODHKTqe7MXmKWRDEK46mN7MVc/edit?usp=sharing)
-* Second Iteration
+* [Second Iteration](https://docs.google.com/presentation/d/1ngwja-iu0im6adGUNdA7fg5fRvlu-M4QdKVzBWRjvgQ/edit?usp=sharing)
