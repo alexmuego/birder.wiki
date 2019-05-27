@@ -40,5 +40,5 @@ As an administrator, i may delete every tweets on the system. For that, after su
 
 ## Story Boards
 
-* [First Iteration](https://docs.google.com/presentation/d/1cZR19oimoVkCnGwyt4ODHKTqe7MXmKWRDEK46mN7MVc/edit?usp=sharing)
-* [Second Iteration](https://docs.google.com/presentation/d/1ngwja-iu0im6adGUNdA7fg5fRvlu-M4QdKVzBWRjvgQ/edit?usp=sharing)
+* [First sprint](https://docs.google.com/presentation/d/1cZR19oimoVkCnGwyt4ODHKTqe7MXmKWRDEK46mN7MVc/edit?usp=sharing)
+* [Second sprint](https://docs.google.com/presentation/d/1ngwja-iu0im6adGUNdA7fg5fRvlu-M4QdKVzBWRjvgQ/edit?usp=sharing)
